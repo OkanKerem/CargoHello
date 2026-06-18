@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ef4a71505df8d140bda98136bf258ce, type: 3}
+  m_Name: FastEx
+  m_EditorClassIdentifier: 
+  companyName: FastEx
+  brandColor: {r: 1, g: 0.4, b: 0, a: 1}
+  logo: {fileID: 2800000, guid: c42cc9aa91b01ae4bb81e4e9e9ad4e8d, type: 3}
+  patienceMultiplier: 0.65
+  damagedChance: 0.08
+  fragileChance: 0.12
+  arrivalDelayMultiplier: 0.7
